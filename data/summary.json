@@ -1,7 +1,7 @@
 {
   "season": "2026-27",
-  "data_version": 73,
-  "updated_at_utc": "2026-11-28T22:32:46Z",
+  "data_version": 74,
+  "updated_at_utc": "2026-11-29T03:32:41Z",
   "gw_list": [
     {
       "gw": 1,
@@ -164,8 +164,8 @@
       "manager_avatar": "assets/avatar/ocean.jpg",
       "score": 28,
       "total_points": 688,
-      "overall_rank": 1250634,
-      "gw_rank": 550899,
+      "overall_rank": 1252503,
+      "gw_rank": 567157,
       "chips": [],
       "transfers_count": 1,
       "transfers_cost": 0,
