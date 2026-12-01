@@ -1,7 +1,7 @@
 {
   "season": "2026-27",
-  "data_version": 77,
-  "updated_at_utc": "2026-11-30T13:05:53Z",
+  "data_version": 78,
+  "updated_at_utc": "2026-12-01T04:05:00Z",
   "gw_list": [
     {
       "gw": 1,
@@ -159,7 +159,7 @@
     },
     {
       "gw": 12,
-      "status": "live",
+      "status": "sealed",
       "manager": "欧巡",
       "manager_avatar": "assets/avatar/ocean.jpg",
       "score": 43,
