@@ -1,16 +1,16 @@
 {
   "season": "2026-27",
   "gw": 13,
-  "status": "live",
+  "status": "sealed",
   "summary": {
     "gw": 13,
-    "status": "live",
+    "status": "sealed",
     "manager": "欧巡",
     "manager_avatar": "assets/avatar/ocean.jpg",
-    "score": 37,
-    "total_points": 740,
-    "overall_rank": 2321696,
-    "gw_rank": 6762500,
+    "score": 38,
+    "total_points": 741,
+    "overall_rank": 2433184,
+    "gw_rank": 8226482,
     "chips": [],
     "transfers_count": 1,
     "transfers_cost": 0,
@@ -41,15 +41,15 @@
         "points": 0
       },
       {
-        "element": 31,
-        "name": "Konsa",
-        "team": "ARS",
+        "element": 334,
+        "name": "Muharemović",
+        "team": "LEE",
         "position_type": "DEF",
         "is_captain": false,
         "is_vice_captain": false,
         "multiplier": 1,
         "is_substitute": false,
-        "points": 0
+        "points": 1
       },
       {
         "element": 4,
@@ -61,6 +61,17 @@
         "multiplier": 1,
         "is_substitute": false,
         "points": 2
+      },
+      {
+        "element": 453,
+        "name": "Barnes",
+        "team": "NEW",
+        "position_type": "MID",
+        "is_captain": false,
+        "is_vice_captain": false,
+        "multiplier": 1,
+        "is_substitute": false,
+        "points": 15
       },
       {
         "element": 154,
@@ -96,17 +107,6 @@
         "points": 2
       },
       {
-        "element": 453,
-        "name": "Barnes",
-        "team": "NEW",
-        "position_type": "MID",
-        "is_captain": false,
-        "is_vice_captain": false,
-        "multiplier": 1,
-        "is_substitute": false,
-        "points": 15
-      },
-      {
         "element": 346,
         "name": "Calvert-Lewin",
         "team": "LEE",
@@ -118,9 +118,9 @@
         "points": 2
       },
       {
-        "element": 166,
-        "name": "N.Jackson",
-        "team": "AVL",
+        "element": 379,
+        "name": "Isak",
+        "team": "LIV",
         "position_type": "FWD",
         "is_captain": false,
         "is_vice_captain": false,
@@ -129,9 +129,9 @@
         "points": 2
       },
       {
-        "element": 379,
-        "name": "Isak",
-        "team": "LIV",
+        "element": 166,
+        "name": "N.Jackson",
+        "team": "AVL",
         "position_type": "FWD",
         "is_captain": false,
         "is_vice_captain": false,
@@ -153,15 +153,15 @@
         "points": 0
       },
       {
-        "element": 334,
-        "name": "Muharemović",
-        "team": "LEE",
+        "element": 31,
+        "name": "Konsa",
+        "team": "ARS",
         "position_type": "DEF",
         "is_captain": false,
         "is_vice_captain": false,
         "multiplier": 0,
         "is_substitute": true,
-        "points": 1
+        "points": 0
       },
       {
         "element": 115,
