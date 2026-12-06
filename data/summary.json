@@ -1,7 +1,7 @@
 {
   "season": "2026-27",
-  "data_version": 84,
-  "updated_at_utc": "2026-12-05T19:08:30Z",
+  "data_version": 85,
+  "updated_at_utc": "2026-12-06T01:07:02Z",
   "gw_list": [
     {
       "gw": 1,
@@ -190,10 +190,10 @@
       "status": "live",
       "manager": "欧巡",
       "manager_avatar": "assets/avatar/ocean.jpg",
-      "score": 0,
-      "total_points": 741,
-      "overall_rank": 2433184,
-      "gw_rank": null,
+      "score": 45,
+      "total_points": 786,
+      "overall_rank": 2144909,
+      "gw_rank": 2598535,
       "chips": [],
       "transfers_count": 1,
       "transfers_cost": 0,

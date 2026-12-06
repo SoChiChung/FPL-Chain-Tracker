@@ -7,10 +7,10 @@
     "status": "live",
     "manager": "欧巡",
     "manager_avatar": "assets/avatar/ocean.jpg",
-    "score": 0,
-    "total_points": 741,
-    "overall_rank": 2433184,
-    "gw_rank": null,
+    "score": 45,
+    "total_points": 786,
+    "overall_rank": 2144909,
+    "gw_rank": 2598535,
     "chips": [],
     "transfers_count": 1,
     "transfers_cost": 0,
@@ -27,7 +27,7 @@
         "is_vice_captain": false,
         "multiplier": 1,
         "is_substitute": false,
-        "points": 0
+        "points": 3
       },
       {
         "element": 115,
