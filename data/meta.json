@@ -7,17 +7,17 @@
     "player_first_name": "WUDI",
     "player_last_name": "WUDI",
     "started_event": 1,
-    "current_event": 14
+    "current_event": 15
   },
   "current_gw": {
-    "id": 14,
+    "id": 15,
     "status": "live"
   },
   "next_deadline": {
-    "gw": 15,
-    "deadline_utc": "2026-12-12T13:30:00Z",
-    "deadline_beijing": "2026-12-12T21:30:00+08:00",
-    "deadline_timestamp": 1797082200000
+    "gw": 16,
+    "deadline_utc": "2026-12-19T11:00:00Z",
+    "deadline_beijing": "2026-12-19T19:00:00+08:00",
+    "deadline_timestamp": 1797678000000
   },
   "events": [
     {
@@ -153,7 +153,7 @@
       "deadline_beijing": "2026-12-12T21:30:00+08:00",
       "deadline_timestamp": 1797082200000,
       "finished": false,
-      "status": "upcoming"
+      "status": "live"
     },
     {
       "id": 16,
@@ -383,14 +383,14 @@
       "start_gw": 11,
       "end_gw": 14,
       "avatar": "assets/avatar/ocean.jpg",
-      "active": true
+      "active": false
     },
     {
       "name": "中国合伙人",
       "start_gw": 15,
       "end_gw": 18,
       "avatar": "assets/avatar/gsg.jpg",
-      "active": false
+      "active": true
     },
     {
       "name": "进藤光",
@@ -460,7 +460,7 @@
     "transfer_pool": 4
   },
   "seal_after_hours": 48.0,
-  "data_version": 88,
-  "generated_at_utc": "2026-12-07T23:39:18Z",
-  "server_timestamp": 1796686758887
+  "data_version": 89,
+  "generated_at_utc": "2026-12-13T03:10:05Z",
+  "server_timestamp": 1797131405676
 }
