@@ -1,7 +1,7 @@
 {
   "season": "2026-27",
-  "data_version": 92,
-  "updated_at_utc": "2026-12-15T05:30:58Z",
+  "data_version": 93,
+  "updated_at_utc": "2026-12-16T01:59:53Z",
   "gw_list": [
     {
       "gw": 1,
@@ -201,13 +201,13 @@
     },
     {
       "gw": 15,
-      "status": "live",
+      "status": "sealed",
       "manager": "中国合伙人",
       "manager_avatar": "assets/avatar/gsg.jpg",
-      "score": 60,
-      "total_points": 861,
-      "overall_rank": 1935859,
-      "gw_rank": 3642543,
+      "score": 68,
+      "total_points": 869,
+      "overall_rank": 1765514,
+      "gw_rank": 2683050,
       "chips": [],
       "transfers_count": 1,
       "transfers_cost": 0,

@@ -1,16 +1,16 @@
 {
   "season": "2026-27",
   "gw": 15,
-  "status": "live",
+  "status": "sealed",
   "summary": {
     "gw": 15,
-    "status": "live",
+    "status": "sealed",
     "manager": "中国合伙人",
     "manager_avatar": "assets/avatar/gsg.jpg",
-    "score": 60,
-    "total_points": 861,
-    "overall_rank": 1935859,
-    "gw_rank": 3642543,
+    "score": 68,
+    "total_points": 869,
+    "overall_rank": 1765514,
+    "gw_rank": 2683050,
     "chips": [],
     "transfers_count": 1,
     "transfers_cost": 0,
@@ -28,6 +28,17 @@
         "multiplier": 1,
         "is_substitute": false,
         "points": 1
+      },
+      {
+        "element": 334,
+        "name": "Muharemović",
+        "team": "LEE",
+        "position_type": "DEF",
+        "is_captain": false,
+        "is_vice_captain": false,
+        "multiplier": 1,
+        "is_substitute": false,
+        "points": 8
       },
       {
         "element": 115,
@@ -52,26 +63,15 @@
         "points": 2
       },
       {
-        "element": 112,
-        "name": "Van Hecke",
-        "team": "TOT",
-        "position_type": "DEF",
-        "is_captain": false,
-        "is_vice_captain": true,
-        "multiplier": 1,
-        "is_substitute": false,
-        "points": 0
-      },
-      {
-        "element": 53,
-        "name": "Manzambi",
-        "team": "AVL",
+        "element": 453,
+        "name": "Barnes",
+        "team": "NEW",
         "position_type": "MID",
-        "is_captain": false,
+        "is_captain": true,
         "is_vice_captain": false,
-        "multiplier": 1,
+        "multiplier": 2,
         "is_substitute": false,
-        "points": 11
+        "points": 3
       },
       {
         "element": 366,
@@ -85,20 +85,9 @@
         "points": 3
       },
       {
-        "element": 453,
-        "name": "Barnes",
-        "team": "NEW",
-        "position_type": "MID",
-        "is_captain": true,
-        "is_vice_captain": false,
-        "multiplier": 2,
-        "is_substitute": false,
-        "points": 3
-      },
-      {
-        "element": 40,
-        "name": "Rogers",
-        "team": "CHE",
+        "element": 124,
+        "name": "Groß",
+        "team": "BHA",
         "position_type": "MID",
         "is_captain": false,
         "is_vice_captain": false,
@@ -107,9 +96,20 @@
         "points": 10
       },
       {
-        "element": 124,
-        "name": "Groß",
-        "team": "BHA",
+        "element": 53,
+        "name": "Manzambi",
+        "team": "AVL",
+        "position_type": "MID",
+        "is_captain": false,
+        "is_vice_captain": false,
+        "multiplier": 1,
+        "is_substitute": false,
+        "points": 11
+      },
+      {
+        "element": 40,
+        "name": "Rogers",
+        "team": "CHE",
         "position_type": "MID",
         "is_captain": false,
         "is_vice_captain": false,
@@ -153,15 +153,15 @@
         "points": 0
       },
       {
-        "element": 334,
-        "name": "Muharemović",
-        "team": "LEE",
+        "element": 112,
+        "name": "Van Hecke",
+        "team": "TOT",
         "position_type": "DEF",
         "is_captain": false,
-        "is_vice_captain": false,
+        "is_vice_captain": true,
         "multiplier": 0,
         "is_substitute": true,
-        "points": 8
+        "points": 0
       },
       {
         "element": 166,
