@@ -27,7 +27,7 @@
         "is_vice_captain": false,
         "multiplier": 1,
         "is_substitute": false,
-        "points": 0
+        "points": 6
       },
       {
         "element": 115,
@@ -93,7 +93,7 @@
         "is_vice_captain": false,
         "multiplier": 2,
         "is_substitute": false,
-        "points": 0
+        "points": 18
       },
       {
         "element": 40,
@@ -126,7 +126,7 @@
         "is_vice_captain": false,
         "multiplier": 1,
         "is_substitute": false,
-        "points": 0
+        "points": 2
       },
       {
         "element": 223,
@@ -161,7 +161,7 @@
         "is_vice_captain": false,
         "multiplier": 0,
         "is_substitute": true,
-        "points": 0
+        "points": 6
       },
       {
         "element": 166,
