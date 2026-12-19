@@ -1,0 +1,192 @@
+{
+  "season": "2026-27",
+  "gw": 16,
+  "status": "live",
+  "summary": {
+    "gw": 16,
+    "status": "live",
+    "manager": "中国合伙人",
+    "manager_avatar": "assets/avatar/gsg.jpg",
+    "score": 0,
+    "total_points": 869,
+    "overall_rank": 1765514,
+    "gw_rank": null,
+    "chips": [],
+    "transfers_count": 0,
+    "transfers_cost": 0,
+    "has_detail": true
+  },
+  "lineup": {
+    "starters": [
+      {
+        "element": 384,
+        "name": "Donnarumma",
+        "team": "MCI",
+        "position_type": "GKP",
+        "is_captain": false,
+        "is_vice_captain": false,
+        "multiplier": 1,
+        "is_substitute": false,
+        "points": 0
+      },
+      {
+        "element": 115,
+        "name": "De Cuyper",
+        "team": "BHA",
+        "position_type": "DEF",
+        "is_captain": false,
+        "is_vice_captain": false,
+        "multiplier": 1,
+        "is_substitute": false,
+        "points": 0
+      },
+      {
+        "element": 4,
+        "name": "Gabriel",
+        "team": "ARS",
+        "position_type": "DEF",
+        "is_captain": false,
+        "is_vice_captain": false,
+        "multiplier": 1,
+        "is_substitute": false,
+        "points": 0
+      },
+      {
+        "element": 112,
+        "name": "Van Hecke",
+        "team": "TOT",
+        "position_type": "DEF",
+        "is_captain": false,
+        "is_vice_captain": true,
+        "multiplier": 1,
+        "is_substitute": false,
+        "points": 0
+      },
+      {
+        "element": 53,
+        "name": "Manzambi",
+        "team": "AVL",
+        "position_type": "MID",
+        "is_captain": false,
+        "is_vice_captain": false,
+        "multiplier": 1,
+        "is_substitute": false,
+        "points": 0
+      },
+      {
+        "element": 366,
+        "name": "Wirtz",
+        "team": "LIV",
+        "position_type": "MID",
+        "is_captain": false,
+        "is_vice_captain": false,
+        "multiplier": 1,
+        "is_substitute": false,
+        "points": 0
+      },
+      {
+        "element": 453,
+        "name": "Barnes",
+        "team": "NEW",
+        "position_type": "MID",
+        "is_captain": true,
+        "is_vice_captain": false,
+        "multiplier": 2,
+        "is_substitute": false,
+        "points": 0
+      },
+      {
+        "element": 40,
+        "name": "Rogers",
+        "team": "CHE",
+        "position_type": "MID",
+        "is_captain": false,
+        "is_vice_captain": false,
+        "multiplier": 1,
+        "is_substitute": false,
+        "points": 0
+      },
+      {
+        "element": 124,
+        "name": "Groß",
+        "team": "BHA",
+        "position_type": "MID",
+        "is_captain": false,
+        "is_vice_captain": false,
+        "multiplier": 1,
+        "is_substitute": false,
+        "points": 0
+      },
+      {
+        "element": 346,
+        "name": "Calvert-Lewin",
+        "team": "LEE",
+        "position_type": "FWD",
+        "is_captain": false,
+        "is_vice_captain": false,
+        "multiplier": 1,
+        "is_substitute": false,
+        "points": 0
+      },
+      {
+        "element": 223,
+        "name": "Mateta",
+        "team": "CRY",
+        "position_type": "FWD",
+        "is_captain": false,
+        "is_vice_captain": false,
+        "multiplier": 1,
+        "is_substitute": false,
+        "points": 0
+      }
+    ],
+    "subs": [
+      {
+        "element": 58,
+        "name": "Forster",
+        "team": "BOU",
+        "position_type": "GKP",
+        "is_captain": false,
+        "is_vice_captain": false,
+        "multiplier": 0,
+        "is_substitute": true,
+        "points": 0
+      },
+      {
+        "element": 334,
+        "name": "Muharemović",
+        "team": "LEE",
+        "position_type": "DEF",
+        "is_captain": false,
+        "is_vice_captain": false,
+        "multiplier": 0,
+        "is_substitute": true,
+        "points": 0
+      },
+      {
+        "element": 166,
+        "name": "N.Jackson",
+        "team": "AVL",
+        "position_type": "FWD",
+        "is_captain": false,
+        "is_vice_captain": false,
+        "multiplier": 0,
+        "is_substitute": true,
+        "points": 0
+      },
+      {
+        "element": 31,
+        "name": "Konsa",
+        "team": "ARS",
+        "position_type": "DEF",
+        "is_captain": false,
+        "is_vice_captain": false,
+        "multiplier": 0,
+        "is_substitute": true,
+        "points": 0
+      }
+    ]
+  },
+  "transfers": [],
+  "chips": []
+}

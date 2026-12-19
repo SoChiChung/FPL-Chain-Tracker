@@ -7,17 +7,17 @@
     "player_first_name": "WUDI",
     "player_last_name": "WUDI",
     "started_event": 1,
-    "current_event": 15
+    "current_event": 16
   },
   "current_gw": {
-    "id": 15,
+    "id": 16,
     "status": "live"
   },
   "next_deadline": {
-    "gw": 16,
-    "deadline_utc": "2026-12-19T11:00:00Z",
-    "deadline_beijing": "2026-12-19T19:00:00+08:00",
-    "deadline_timestamp": 1797678000000
+    "gw": 17,
+    "deadline_utc": "2026-12-26T11:00:00Z",
+    "deadline_beijing": "2026-12-26T19:00:00+08:00",
+    "deadline_timestamp": 1798282800000
   },
   "events": [
     {
@@ -162,7 +162,7 @@
       "deadline_beijing": "2026-12-19T19:00:00+08:00",
       "deadline_timestamp": 1797678000000,
       "finished": false,
-      "status": "upcoming"
+      "status": "live"
     },
     {
       "id": 17,
@@ -460,7 +460,7 @@
     "transfer_pool": 4
   },
   "seal_after_hours": 48.0,
-  "data_version": 93,
-  "generated_at_utc": "2026-12-16T01:59:53Z",
-  "server_timestamp": 1797386393921
+  "data_version": 94,
+  "generated_at_utc": "2026-12-19T11:38:19Z",
+  "server_timestamp": 1797680299971
 }
