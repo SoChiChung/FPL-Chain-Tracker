@@ -7,10 +7,10 @@
     "status": "live",
     "manager": "中国合伙人",
     "manager_avatar": "assets/avatar/gsg.jpg",
-    "score": 0,
+    "score": 40,
     "total_points": 968,
     "overall_rank": 1278410,
-    "gw_rank": null,
+    "gw_rank": 6738085,
     "chips": [],
     "transfers_count": 0,
     "transfers_cost": 0,
@@ -27,7 +27,7 @@
         "is_vice_captain": false,
         "multiplier": 1,
         "is_substitute": false,
-        "points": 0
+        "points": 3
       },
       {
         "element": 115,
@@ -93,7 +93,7 @@
         "is_vice_captain": false,
         "multiplier": 2,
         "is_substitute": false,
-        "points": 0
+        "points": 2
       },
       {
         "element": 40,
