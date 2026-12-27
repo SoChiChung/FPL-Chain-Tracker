@@ -460,7 +460,7 @@
     "transfer_pool": 4
   },
   "seal_after_hours": 48.0,
-  "data_version": 105,
-  "generated_at_utc": "2026-12-26T23:26:32Z",
-  "server_timestamp": 1798327592603
+  "data_version": 106,
+  "generated_at_utc": "2026-12-27T02:44:53Z",
+  "server_timestamp": 1798339493817
 }
