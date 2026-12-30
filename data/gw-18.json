@@ -1,0 +1,217 @@
+{
+  "season": "2026-27",
+  "gw": 18,
+  "status": "live",
+  "summary": {
+    "gw": 18,
+    "status": "live",
+    "manager": "中国合伙人",
+    "manager_avatar": "assets/avatar/gsg.jpg",
+    "score": 34,
+    "total_points": 1016,
+    "overall_rank": 1775730,
+    "gw_rank": 151148,
+    "chips": [],
+    "transfers_count": 3,
+    "transfers_cost": 0,
+    "has_detail": true
+  },
+  "lineup": {
+    "starters": [
+      {
+        "element": 384,
+        "name": "Donnarumma",
+        "team": "MCI",
+        "position_type": "GKP",
+        "is_captain": false,
+        "is_vice_captain": false,
+        "multiplier": 1,
+        "is_substitute": false,
+        "points": 0
+      },
+      {
+        "element": 115,
+        "name": "De Cuyper",
+        "team": "BHA",
+        "position_type": "DEF",
+        "is_captain": false,
+        "is_vice_captain": false,
+        "multiplier": 1,
+        "is_substitute": false,
+        "points": 2
+      },
+      {
+        "element": 4,
+        "name": "Gabriel",
+        "team": "ARS",
+        "position_type": "DEF",
+        "is_captain": false,
+        "is_vice_captain": false,
+        "multiplier": 1,
+        "is_substitute": false,
+        "points": 0
+      },
+      {
+        "element": 112,
+        "name": "Van Hecke",
+        "team": "TOT",
+        "position_type": "DEF",
+        "is_captain": false,
+        "is_vice_captain": false,
+        "multiplier": 1,
+        "is_substitute": false,
+        "points": 2
+      },
+      {
+        "element": 598,
+        "name": "Elvedi",
+        "team": "LEE",
+        "position_type": "DEF",
+        "is_captain": false,
+        "is_vice_captain": false,
+        "multiplier": 1,
+        "is_substitute": false,
+        "points": 14
+      },
+      {
+        "element": 334,
+        "name": "Muharemović",
+        "team": "LEE",
+        "position_type": "DEF",
+        "is_captain": false,
+        "is_vice_captain": false,
+        "multiplier": 1,
+        "is_substitute": false,
+        "points": 6
+      },
+      {
+        "element": 366,
+        "name": "Wirtz",
+        "team": "LIV",
+        "position_type": "MID",
+        "is_captain": false,
+        "is_vice_captain": false,
+        "multiplier": 1,
+        "is_substitute": false,
+        "points": 0
+      },
+      {
+        "element": 453,
+        "name": "Barnes",
+        "team": "NEW",
+        "position_type": "MID",
+        "is_captain": false,
+        "is_vice_captain": false,
+        "multiplier": 1,
+        "is_substitute": false,
+        "points": 0
+      },
+      {
+        "element": 40,
+        "name": "Rogers",
+        "team": "CHE",
+        "position_type": "MID",
+        "is_captain": false,
+        "is_vice_captain": true,
+        "multiplier": 1,
+        "is_substitute": false,
+        "points": 0
+      },
+      {
+        "element": 346,
+        "name": "Calvert-Lewin",
+        "team": "LEE",
+        "position_type": "FWD",
+        "is_captain": false,
+        "is_vice_captain": false,
+        "multiplier": 1,
+        "is_substitute": false,
+        "points": 6
+      },
+      {
+        "element": 411,
+        "name": "Haaland",
+        "team": "MCI",
+        "position_type": "FWD",
+        "is_captain": true,
+        "is_vice_captain": false,
+        "multiplier": 2,
+        "is_substitute": false,
+        "points": 2
+      }
+    ],
+    "subs": [
+      {
+        "element": 58,
+        "name": "Forster",
+        "team": "BOU",
+        "position_type": "GKP",
+        "is_captain": false,
+        "is_vice_captain": false,
+        "multiplier": 0,
+        "is_substitute": true,
+        "points": 0
+      },
+      {
+        "element": 166,
+        "name": "N.Jackson",
+        "team": "AVL",
+        "position_type": "FWD",
+        "is_captain": false,
+        "is_vice_captain": false,
+        "multiplier": 0,
+        "is_substitute": true,
+        "points": 0
+      },
+      {
+        "element": 124,
+        "name": "Groß",
+        "team": "BHA",
+        "position_type": "MID",
+        "is_captain": false,
+        "is_vice_captain": false,
+        "multiplier": 0,
+        "is_substitute": true,
+        "points": 5
+      },
+      {
+        "element": 127,
+        "name": "Gomez",
+        "team": "BHA",
+        "position_type": "MID",
+        "is_captain": false,
+        "is_vice_captain": false,
+        "multiplier": 0,
+        "is_substitute": true,
+        "points": 3
+      }
+    ]
+  },
+  "transfers": [
+    {
+      "element_in": 598,
+      "element_in_name": "Elvedi",
+      "element_out": 31,
+      "element_out_name": "Konsa",
+      "gw": 18,
+      "time_utc": "2026-12-27T05:56:16.084921Z"
+    },
+    {
+      "element_in": 127,
+      "element_in_name": "Gomez",
+      "element_out": 53,
+      "element_out_name": "Manzambi",
+      "gw": 18,
+      "time_utc": "2026-12-27T05:56:16.088525Z"
+    },
+    {
+      "element_in": 411,
+      "element_in_name": "Haaland",
+      "element_out": 223,
+      "element_out_name": "Mateta",
+      "gw": 18,
+      "time_utc": "2026-12-27T05:56:16.088736Z"
+    }
+  ],
+  "chips": []
+}

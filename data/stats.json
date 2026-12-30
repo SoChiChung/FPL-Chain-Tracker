@@ -1,7 +1,7 @@
 {
   "season": "2026-27",
-  "data_version": 110,
-  "updated_at_utc": "2026-12-28T19:51:40Z",
+  "data_version": 111,
+  "updated_at_utc": "2026-12-30T00:13:19Z",
   "season_settled": false,
   "managers": [
     {
@@ -166,16 +166,16 @@
       "end_gw": 18,
       "gw_count": 4,
       "completed": false,
-      "live": false,
-      "avg_rank": 1606551.3,
+      "live": true,
+      "avg_rank": 1648846.0,
       "best_rank": 1278410,
-      "avg_score": 71.7,
+      "avg_score": 62.2,
       "best_score": 99,
-      "worst_score": 48,
-      "total_score": 215,
-      "rank_change": null,
+      "worst_score": 34,
+      "total_score": 249,
+      "rank_change": -173955,
       "chips_used": [],
-      "total_transfers": 1,
+      "total_transfers": 4,
       "total_transfers_cost": 0,
       "score": 0,
       "settled": false,
@@ -187,7 +187,7 @@
         "weekly_or_award": 0,
         "transfer_award": null,
         "transfer_eligible": true,
-        "transfer_count": 1,
+        "transfer_count": 4,
         "hit_penalty": 0,
         "hit_cost": 0,
         "chip_penalty": 0,
@@ -477,8 +477,8 @@
     "total_points": 1016,
     "best_rank": 1278410,
     "current_rank": 1775730,
-    "gw_played": 17,
-    "total_transfers": 13,
+    "gw_played": 18,
+    "total_transfers": 16,
     "total_transfers_cost": 0
   }
 }
