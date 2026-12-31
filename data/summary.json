@@ -1,7 +1,7 @@
 {
   "season": "2026-27",
-  "data_version": 115,
-  "updated_at_utc": "2026-12-31T17:44:13Z",
+  "data_version": 116,
+  "updated_at_utc": "2026-12-31T23:14:58Z",
   "gw_list": [
     {
       "gw": 1,
@@ -243,7 +243,7 @@
     },
     {
       "gw": 18,
-      "status": "finished",
+      "status": "sealed",
       "manager": "中国合伙人",
       "manager_avatar": "assets/avatar/gsg.jpg",
       "score": 83,
