@@ -179,8 +179,8 @@
       "deadline_utc": "2026-12-29T18:00:00Z",
       "deadline_beijing": "2026-12-30T02:00:00+08:00",
       "deadline_timestamp": 1798567200000,
-      "finished": false,
-      "status": "live"
+      "finished": true,
+      "status": "finished"
     },
     {
       "id": 19,
@@ -460,7 +460,7 @@
     "transfer_pool": 4
   },
   "seal_after_hours": 48.0,
-  "data_version": 114,
-  "generated_at_utc": "2026-12-31T09:44:22Z",
-  "server_timestamp": 1798710262518
+  "data_version": 115,
+  "generated_at_utc": "2026-12-31T17:44:13Z",
+  "server_timestamp": 1798739053879
 }
