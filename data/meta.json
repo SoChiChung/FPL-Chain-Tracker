@@ -7,17 +7,17 @@
     "player_first_name": "WUDI",
     "player_last_name": "WUDI",
     "started_event": 1,
-    "current_event": 18
+    "current_event": 19
   },
   "current_gw": {
-    "id": 18,
+    "id": 19,
     "status": "live"
   },
   "next_deadline": {
-    "gw": 19,
-    "deadline_utc": "2027-01-01T18:30:00Z",
-    "deadline_beijing": "2027-01-02T02:30:00+08:00",
-    "deadline_timestamp": 1798828200000
+    "gw": 20,
+    "deadline_utc": "2027-01-05T18:00:00Z",
+    "deadline_beijing": "2027-01-06T02:00:00+08:00",
+    "deadline_timestamp": 1799172000000
   },
   "events": [
     {
@@ -189,7 +189,7 @@
       "deadline_beijing": "2027-01-02T02:30:00+08:00",
       "deadline_timestamp": 1798828200000,
       "finished": false,
-      "status": "upcoming"
+      "status": "live"
     },
     {
       "id": 20,
@@ -390,14 +390,14 @@
       "start_gw": 15,
       "end_gw": 18,
       "avatar": "assets/avatar/gsg.jpg",
-      "active": true
+      "active": false
     },
     {
       "name": "进藤光",
       "start_gw": 19,
       "end_gw": 22,
       "avatar": "assets/avatar/jtg.jpg",
-      "active": false
+      "active": true
     },
     {
       "name": "香克利",
@@ -460,7 +460,7 @@
     "transfer_pool": 4
   },
   "seal_after_hours": 48.0,
-  "data_version": 116,
-  "generated_at_utc": "2026-12-31T23:14:58Z",
-  "server_timestamp": 1798758898593
+  "data_version": 117,
+  "generated_at_utc": "2027-01-01T20:16:41Z",
+  "server_timestamp": 1798834601372
 }

@@ -1,0 +1,201 @@
+{
+  "season": "2026-27",
+  "gw": 19,
+  "status": "live",
+  "summary": {
+    "gw": 19,
+    "status": "live",
+    "manager": "进藤光",
+    "manager_avatar": "assets/avatar/jtg.jpg",
+    "score": 0,
+    "total_points": 1099,
+    "overall_rank": 1273892,
+    "gw_rank": null,
+    "chips": [],
+    "transfers_count": 1,
+    "transfers_cost": 0,
+    "has_detail": true
+  },
+  "lineup": {
+    "starters": [
+      {
+        "element": 572,
+        "name": "Tzolakis",
+        "team": "HUL",
+        "position_type": "GKP",
+        "is_captain": false,
+        "is_vice_captain": false,
+        "multiplier": 1,
+        "is_substitute": false,
+        "points": 0
+      },
+      {
+        "element": 115,
+        "name": "De Cuyper",
+        "team": "BHA",
+        "position_type": "DEF",
+        "is_captain": false,
+        "is_vice_captain": false,
+        "multiplier": 1,
+        "is_substitute": false,
+        "points": 0
+      },
+      {
+        "element": 4,
+        "name": "Gabriel",
+        "team": "ARS",
+        "position_type": "DEF",
+        "is_captain": false,
+        "is_vice_captain": false,
+        "multiplier": 1,
+        "is_substitute": false,
+        "points": 0
+      },
+      {
+        "element": 334,
+        "name": "Muharemović",
+        "team": "LEE",
+        "position_type": "DEF",
+        "is_captain": false,
+        "is_vice_captain": false,
+        "multiplier": 1,
+        "is_substitute": false,
+        "points": 1
+      },
+      {
+        "element": 127,
+        "name": "Gomez",
+        "team": "BHA",
+        "position_type": "MID",
+        "is_captain": false,
+        "is_vice_captain": false,
+        "multiplier": 1,
+        "is_substitute": false,
+        "points": 0
+      },
+      {
+        "element": 366,
+        "name": "Wirtz",
+        "team": "LIV",
+        "position_type": "MID",
+        "is_captain": true,
+        "is_vice_captain": false,
+        "multiplier": 2,
+        "is_substitute": false,
+        "points": 0
+      },
+      {
+        "element": 453,
+        "name": "Barnes",
+        "team": "NEW",
+        "position_type": "MID",
+        "is_captain": false,
+        "is_vice_captain": false,
+        "multiplier": 1,
+        "is_substitute": false,
+        "points": 0
+      },
+      {
+        "element": 40,
+        "name": "Rogers",
+        "team": "CHE",
+        "position_type": "MID",
+        "is_captain": false,
+        "is_vice_captain": false,
+        "multiplier": 1,
+        "is_substitute": false,
+        "points": 0
+      },
+      {
+        "element": 124,
+        "name": "Groß",
+        "team": "BHA",
+        "position_type": "MID",
+        "is_captain": false,
+        "is_vice_captain": false,
+        "multiplier": 1,
+        "is_substitute": false,
+        "points": 0
+      },
+      {
+        "element": 411,
+        "name": "Haaland",
+        "team": "MCI",
+        "position_type": "FWD",
+        "is_captain": false,
+        "is_vice_captain": true,
+        "multiplier": 1,
+        "is_substitute": false,
+        "points": 0
+      },
+      {
+        "element": 346,
+        "name": "Calvert-Lewin",
+        "team": "LEE",
+        "position_type": "FWD",
+        "is_captain": false,
+        "is_vice_captain": false,
+        "multiplier": 1,
+        "is_substitute": false,
+        "points": 4
+      }
+    ],
+    "subs": [
+      {
+        "element": 58,
+        "name": "Forster",
+        "team": "BOU",
+        "position_type": "GKP",
+        "is_captain": false,
+        "is_vice_captain": false,
+        "multiplier": 0,
+        "is_substitute": true,
+        "points": 0
+      },
+      {
+        "element": 598,
+        "name": "Elvedi",
+        "team": "LEE",
+        "position_type": "DEF",
+        "is_captain": false,
+        "is_vice_captain": false,
+        "multiplier": 0,
+        "is_substitute": true,
+        "points": 1
+      },
+      {
+        "element": 166,
+        "name": "N.Jackson",
+        "team": "AVL",
+        "position_type": "FWD",
+        "is_captain": false,
+        "is_vice_captain": false,
+        "multiplier": 0,
+        "is_substitute": true,
+        "points": 0
+      },
+      {
+        "element": 112,
+        "name": "Van Hecke",
+        "team": "TOT",
+        "position_type": "DEF",
+        "is_captain": false,
+        "is_vice_captain": false,
+        "multiplier": 0,
+        "is_substitute": true,
+        "points": 0
+      }
+    ]
+  },
+  "transfers": [
+    {
+      "element_in": 572,
+      "element_in_name": "Tzolakis",
+      "element_out": 384,
+      "element_out_name": "Donnarumma",
+      "gw": 19,
+      "time_utc": "2027-01-01T02:26:24.005441Z"
+    }
+  ],
+  "chips": []
+}

@@ -1,7 +1,7 @@
 {
   "season": "2026-27",
-  "data_version": 116,
-  "updated_at_utc": "2026-12-31T23:14:58Z",
+  "data_version": 117,
+  "updated_at_utc": "2027-01-01T20:16:41Z",
   "gw_list": [
     {
       "gw": 1,
@@ -257,17 +257,17 @@
     },
     {
       "gw": 19,
-      "status": "upcoming",
+      "status": "live",
       "manager": "进藤光",
       "manager_avatar": "assets/avatar/jtg.jpg",
-      "score": null,
-      "total_points": null,
-      "overall_rank": null,
+      "score": 0,
+      "total_points": 1099,
+      "overall_rank": 1273892,
       "gw_rank": null,
-      "chips": null,
-      "transfers_count": 0,
+      "chips": [],
+      "transfers_count": 1,
       "transfers_cost": 0,
-      "has_detail": false
+      "has_detail": true
     },
     {
       "gw": 20,
