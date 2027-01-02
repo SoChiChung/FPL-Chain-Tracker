@@ -7,10 +7,10 @@
     "status": "live",
     "manager": "进藤光",
     "manager_avatar": "assets/avatar/jtg.jpg",
-    "score": 0,
-    "total_points": 1099,
-    "overall_rank": 1273892,
-    "gw_rank": null,
+    "score": 14,
+    "total_points": 1113,
+    "overall_rank": 1137893,
+    "gw_rank": 1415572,
     "chips": [],
     "transfers_count": 1,
     "transfers_cost": 0,
@@ -60,7 +60,7 @@
         "is_vice_captain": false,
         "multiplier": 1,
         "is_substitute": false,
-        "points": 1
+        "points": 2
       },
       {
         "element": 127,
@@ -137,7 +137,7 @@
         "is_vice_captain": false,
         "multiplier": 1,
         "is_substitute": false,
-        "points": 4
+        "points": 12
       }
     ],
     "subs": [
@@ -161,7 +161,7 @@
         "is_vice_captain": false,
         "multiplier": 0,
         "is_substitute": true,
-        "points": 1
+        "points": 2
       },
       {
         "element": 166,
